@@ -297,3 +297,55 @@ to access this varibales => we create two methods
 getter => gets or read a varibale name 
 setter => sets or update a varibale name 
 
+
+
+inheritance => it is concept in which one class acquires the properties (variable) and method of another class 
+
+
+why we use it 
+
+code reusability
+code duplication 
+method overriding 
+
+person => name , email 
+
+student = name , email , department 
+teacher = name , email , salary 
+
+
+parent class => class whose properties are inherited => base class  => superclass 
+child class => class that inherits properties from another class => derived class => subclass 
+
+extends => establishes inheritance 
+
+class parent {
+
+}
+
+class child extends parent {
+
+}
+
+
+
+types of inheritance 
+
+single inheritance => one parent class => one child class 
+
+multilevel inheritance => grandparent => parent => child 
+
+hierarchical inheritance =>one parent => multiple children 
+
+
+
+multiple inheritance => student with multiple responsibility 
+
+
+multiple cability => interface => implements 
+
+
+hybrid inheritance => combination of inheritance type 
+
+
+
