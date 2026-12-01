@@ -345,7 +345,41 @@ multiple inheritance => student with multiple responsibility
 multiple cability => interface => implements 
 
 
-hybrid inheritance => combination of inheritance type 
+hybrid inheritance => combination of inheritance type '
+
+
+
+
+3. Polymorphism => poly  => multiple  , many 
+ morphism  =>  form 
+
+ one thing having multiple forms 
+
+ it allows the same method name or refrence to perform different actions depending on this situations 
+
+
+ there are two types of polymorphism 
+
+ 1. compile time polymorophism => method overloading  => the same name but different parameters 
+ 2. runtime polymorophism  =>  method overriding => child class provides its own implemention of a parent class method overriding
+
+
+
+abstraction => it means hiding internal implemention detais and showing only essential features to the user 
+
+
+
+to make a abstraction class 
+1. abstract class  => it can be declared using abstarct class 
+note => we cannot create an object directly from an abstarct class 
+abstract method => without a body => only declare 
+normal method => with a body 
+variables , constructor
+2. interface 
+
+
+
+
 
 
 
