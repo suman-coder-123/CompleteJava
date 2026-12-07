@@ -60,17 +60,17 @@
 /**
  * Super
  */
-public class Super {
+// public class Super {
 
-    public static void main(String[] args) {
+//     public static void main(String[] args) {
         
         // final int age = 20;
         // System.out.println(age);
 
         // age = 25;
         // System.out.println(age);
-    }
-}
+//     }
+// }
 
 
 // class Parent {
@@ -86,13 +86,93 @@ public class Super {
 // }
 
 
-final class Bank {
-    void  show() {
-        System.out.println("welcome");
-    }
-}
+// final class Bank {
+//     void  show() {
+//         System.out.println("welcome");
+//     }
+// }
 
 
 // class SBI extends Bank {
 
 // }
+
+
+
+
+
+/**
+ * Super
+ */
+public class Super {
+
+    public static void main(String[] args) {
+        System.out.println("static");
+
+        // Student s1 = new Student(101, "suman");
+        // s1.display();
+
+        Person p1 = new Person();
+        Person p2 = new Person();
+
+        College.Department d = new College.Department();
+        d.display();
+
+
+
+
+    }
+}
+class Student {
+    int roll;
+    String name;
+    String college = "IIM";
+
+    Student (int roll , String name) {
+        this.roll = roll;
+        this.name = name;
+    }
+
+    void display() {
+        System.out.println("Roll no : " + roll);
+        System.out.println("Name : " + name);
+        System.out.println("College : " + college);
+    }
+
+}
+    class calculator {
+        static int add (int a , int b) {
+            return a +b ;
+        }
+
+        static  int multiple (int a , int b) {
+            return a *b;
+        }
+    }
+
+
+    class Person {
+        static String college ;
+
+        static {
+            college = "IIM";
+            System.out.println("static block executed");
+        }
+
+        Person() {
+            System.out.println("constructor executes");
+        }
+
+    }
+
+
+    class College {
+        static  class Department {
+            void display() {
+                System.out.println("computer science ");
+            }
+        }
+    }
+
+
+

@@ -380,14 +380,10 @@ variables , constructor
 
 
 super =>  it refers to the imeediate parent class object 
-
 final => this keyword is used to restrict modification 
 
 
-
-
-
-
+static keyword is used to create memebers that belong to the class rather than individual object 
 
 
 
