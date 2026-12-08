@@ -387,3 +387,19 @@ static keyword is used to create memebers that belong to the class rather than i
 
 
 
+Generics allow us to write classes , interface , and methods that can work with different data type while maintaing type safety 
+
+
+work of Generics 
+
+1. code reusability => we can create one class , or one method that workd on different data types 
+2. type safety 
+3. no unnecessary typecasting 
+4. compile time checking 
+
+
+
+
+
+
+

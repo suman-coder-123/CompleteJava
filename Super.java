@@ -112,34 +112,43 @@ public class Super {
         // Student s1 = new Student(101, "suman");
         // s1.display();
 
-        Person p1 = new Person();
-        Person p2 = new Person();
+        // Person p1 = new Person();
+        // Person p2 = new Person();
 
-        College.Department d = new College.Department();
-        d.display();
+        // College.Department d = new College.Department();
+        // d.display();
+
+
+        int result = calculator.add(12, 34);
+        int result1 = calculator.multiple(10, 20);
+
+        System.out.println( "addition " + result);
+        System.out.println( "multiple" +  result1);
+        System.out.println(calculator.multiple(20, 30));
+
 
 
 
 
     }
 }
-class Student {
-    int roll;
-    String name;
-    String college = "IIM";
+// class Student {
+//     int roll;
+//     String name;
+//     String college = "IIM";
 
-    Student (int roll , String name) {
-        this.roll = roll;
-        this.name = name;
-    }
+//     Student (int roll , String name) {
+//         this.roll = roll;
+//         this.name = name;
+//     }
 
-    void display() {
-        System.out.println("Roll no : " + roll);
-        System.out.println("Name : " + name);
-        System.out.println("College : " + college);
-    }
+//     void display() {
+//         System.out.println("Roll no : " + roll);
+//         System.out.println("Name : " + name);
+//         System.out.println("College : " + college);
+//     }
 
-}
+// }
     class calculator {
         static int add (int a , int b) {
             return a +b ;
@@ -151,19 +160,19 @@ class Student {
     }
 
 
-    class Person {
-        static String college ;
+    // class Person {
+    //     static String college ;
 
-        static {
-            college = "IIM";
-            System.out.println("static block executed");
-        }
+    //     static {
+    //         college = "IIM";
+    //         System.out.println("static block executed");
+    //     }
 
-        Person() {
-            System.out.println("constructor executes");
-        }
+    //     Person() {
+    //         System.out.println("constructor executes");
+    //     }
 
-    }
+    // }
 
 
     class College {
