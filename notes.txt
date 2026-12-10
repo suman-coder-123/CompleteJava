@@ -399,6 +399,13 @@ work of Generics
 
 
 
+type => T 
+key => k 
+element => E 
+Value = v , value 
+
+Generic method => generic method is a method that declare its own type parameter and can work with different data types 
+
 
 
 
