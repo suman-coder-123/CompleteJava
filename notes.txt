@@ -408,5 +408,25 @@ Generic method => generic method is a method that declare its own type parameter
 
 
 
+wildcard => wildcard in java generics represent by ( ? ) and is used when we don't know or 
+don't want to specify the exact generic type
+
+
+T => type parameter 
+? => unknown type 
+
+unbounded wildcard  ( ? ) 
+
+upper bounded wildcard =>  
+
+lower bounded wildcard (? super)
+
+
+
+
+
+
+
+
 
 
