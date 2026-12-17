@@ -461,6 +461,39 @@ collections  => a utility class , provides utility methods or operate  , methods
 
 
 
+list => it is an interface , it represents an ordered collection of elemets 
+=> ordered 
+=> duplicate
+=> index-based 
+=> null element 
+
+
+["suman" , "riya" , null ]
+
+
+
+List<String> students = new List<>();
+
+
+List<String> std = new arrayList<>();
+
+ArrayList => it is class in java that implements the list interface 
+=> multiple element in a dynamically resizable array 
+
+
+1. add => adding element
+2. size => counting elements
+3. remove => delete , remove 
+4. get => accessign element by index 
+5. set => update the element  by index and new value 
+6. contains => existing check 
+
+
+for each => enhanced by for loop 
+
+no start , end , iteration 
+
+
 
 
 
